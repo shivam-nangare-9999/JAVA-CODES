@@ -20,6 +20,9 @@ public class Input {
        Boolean flag = sc.nextBoolean();
        System.out.println("Flag is: "+ flag);
 
+       float floatvalue = sc.nextFloat();
+       System.out.println("Float Value is: "+floatvalue);
+
 
     }
 }
