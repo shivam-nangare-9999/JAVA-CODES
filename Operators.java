@@ -1,3 +1,6 @@
+//Arithmetic Operators
+
+/*
 public class Operators {
    public static void main() {
 
@@ -15,5 +18,47 @@ public class Operators {
        System.out.println(modular);
 
     }
-
 }
+*/
+
+
+
+//Relational operators
+
+/*
+public class Operators {
+
+    public static void main() {
+
+        int currentStreak = 45;
+        int TargetStreak = 50;
+
+        System.out.println(currentStreak == TargetStreak);
+        System.out.println(currentStreak != TargetStreak);
+        System.out.println(currentStreak < TargetStreak);
+        System.out.println(currentStreak > TargetStreak);
+        System.out.println(currentStreak >= TargetStreak);
+        System.out.println(currentStreak <= TargetStreak);
+
+    }
+};
+*/
+
+
+
+//Logical Operator
+
+
+public class Operators {
+    public static void main() {
+
+        boolean completedDSA = true;
+        boolean completedCore = false;
+
+        System.out.println(completedDSA && completedCore);
+        System.out.println(completedDSA || completedCore);
+        System.out.println(!completedCore);
+    }
+}
+
+
