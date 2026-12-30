@@ -19,7 +19,8 @@ public class conditionals {
     }
 }*/
 
-        int marks = 40;
+
+/*        int marks = 40;
 
         if (marks > 90) {
             System.out.println("Excellent");
@@ -37,5 +38,20 @@ public class conditionals {
             System.out.println("you Should More Improvement");
         }
     }
-}
+}*/
 
+        //Nwsted if else
+
+        int age = 12;
+        char gender = 'M';
+
+        if (gender == 'M') {
+            System.out.println("You Are Male");
+            if (age > 18) {
+                System.out.println("Yopu are male and age is > 18");
+            } else {
+                System.out.println("You are male and <= 18 ");
+            }
+        }
+    }
+    }
