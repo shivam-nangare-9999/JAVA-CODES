@@ -20,6 +20,13 @@ public class conditionals {
 }*/
 
 
+
+
+
+
+
+
+
 /*        int marks = 40;
 
         if (marks > 90) {
@@ -40,9 +47,10 @@ public class conditionals {
     }
 }*/
 
+
         //Nwsted if else
 
-        int age = 12;
+       /* int age = 12;
         char gender = 'M';
 
         if (gender == 'M') {
@@ -54,4 +62,14 @@ public class conditionals {
             }
         }
     }
+    }*/
+
+
+//Ternary Operator
+
+
+        int streakDays = 35;
+        String status = (streakDays >= 30) ? "Consistent" : "Innregular";
+        System.out.println(status);
     }
+}
